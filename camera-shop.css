@@ -1,0 +1,115 @@
+.body{
+    margin: 50px 100px 50px 100px ;
+}
+/* heder-style */
+.display-flex{
+   display: flex;
+}
+.nav-item{
+    list-style: none;
+    margin-right: 34px;
+    font-size: 16px;
+}
+.nav-link{
+    text-decoration: none;
+}
+.dark-1{
+    color: rgba(58, 58, 58, 1);
+}
+.navbar{
+    justify-content: space-between;
+}
+.parymaer-image{
+    background-image: url(influencer-gear/images/Circle\ design.svg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+}
+.pink-color{
+    background-color: #E02C6D;
+}
+.parymaer-btn{
+    width: 150px;
+    height: 30px;
+    border-radius: 15px;
+    border: none;
+    margin-top: 20px;
+}
+.parymaer-btn a{
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+.start-your-hader{
+    font-size: 50px;
+}
+.banner{
+    margin-top: 50px;
+    justify-content: space-between;
+}
+.parymaer-image{
+    width: 300px;
+    height: 300px;
+}
+.start-your-name{
+    width: 600px;
+}
+.logos{
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+}
+
+
+
+/* Fist-search-style*/
+.item-box{
+    background: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    height: 380px;
+}
+.shot-img{
+    height: 230px;
+}
+.dark-2{
+    color: #787885;
+}
+.title{
+    font-size: 12px;
+}
+.prics{
+    font-size: 20px;
+}
+.fist-section{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+.polular{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 100px;
+}
+.section-00{
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.Featured{
+    font-size: 40px;
+}
+.footer-section{
+    background-color: #0A0826;
+    color: white;
+    text-align: center;
+    height: 200px;
+    border-radius: 10px;
+    margin-top: 80px;
+}
+.influencer{
+    font-size: 30px;
+}
